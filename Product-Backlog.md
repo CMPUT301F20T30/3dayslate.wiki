@@ -1,7 +1,7 @@
 
 ## Books:
 
-### [US 01.01.01]
+### [US 01.01.01] 
 **Rationale:**
 
 -Each owner can add to their own collection of books, by passing in a title, author, and ISBN.
@@ -22,7 +22,7 @@
 
 
 ### [US 01.02.01]
-**  Rationale:**
+**Rationale:**
 
   -Use an ISBN to get back a book and it’s description!
 
@@ -348,7 +348,7 @@
 
 
 ### [US 05.04.01]
- ** Rationale:**
+ **Rationale:**
 
   -Each borrower should be able to view a list of their outgoing requests that have been accepted.
 
