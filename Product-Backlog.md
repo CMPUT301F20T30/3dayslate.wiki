@@ -1,7 +1,7 @@
 
 ## Books:
 
-### [US 01.01.01] 
+### [US 01.01.01] **COMPLETED**
 **Rationale:**
 
 -Each owner can add to their own collection of books, by passing in a title, author, and ISBN.
@@ -21,7 +21,7 @@
 -Story point size: 1 hour
 
 
-### [US 01.02.01]
+### [US 01.02.01] **COMPLETED**
 **Rationale:**
 
   -Use an ISBN to get back a book and it’s description!
@@ -40,7 +40,7 @@
 
   -Story point size: 5 hours
 
-### [US 01.03.01]
+### [US 01.03.01] **COMPLETED**
   **Rationale:**
 
   -An aspect of the book class that is relatively easy to set
@@ -55,7 +55,7 @@
 
   -Story point size: 0.5 hour
 
-### [US 01.04.01]
+### [US 01.04.01] **COMPLETED**
   **Rationale:**
 
   -Each owner should be able to view their own list of books that are owned by them, and view all relevant information associated with each book in that list.
@@ -72,7 +72,7 @@
   -Story point size: 2 hour
 
 
-### [US 01.05.01]
+### [US 01.05.01] **COMPLETED**
   **Rationale:**
 
   -Click the drop down menu, where you have the option to view the owner’s list of all books, filtered by requested, accepted, and borrowed
@@ -88,7 +88,7 @@
   -Story point size: 3 hour
 
 
-### [US 01.06.01]
+### [US 01.06.01] **COMPLETED**
   **Rationale:**
 
   -Each owner should be able to edit a book description of a book in their collection of owned books
@@ -108,7 +108,7 @@
   -Story point size: 1 hour
 
 
-### [US 01.07.01]
+### [US 01.07.01] **COMPLETED**
   **Rationale:**
 
   -Owners should have an ability to delete a book from their owned books. Might have to make sure that the book being deleted is not being borrowed by anyone before the delete can go through.
@@ -127,7 +127,7 @@
 
 ## User profile:
 
-### [US 02.01.01]
+### [US 02.01.01] **COMPLETED**
   **Rationale:**
 
   -Create a user class. Before creation you need to check through users to make sure the username is unique
@@ -145,7 +145,7 @@
   -Story point size: 1.5 hour
 
 
-### [US 02.02.01]
+### [US 02.02.01] **COMPLETED**
   **Rationale:**
 
   -Edit a user class, ensuring that there is sufficient information and no necessary fields are left blank (ie. phone or email required)
@@ -163,7 +163,7 @@
   -Story point size: 1 hour
 
 
-### [US 02.03.01]
+### [US 02.03.01] **COMPLETED**
   **Rationale:**
 
   -Access information of a user class, if it exists
@@ -183,7 +183,7 @@
   
 ## Searching:
 
-### [US 03.01.01]
+### [US 03.01.01] **COMPLETED**
   **Rationale:**
 
   -Filter through the list of all books in the system and filter through them based on a keyword entered by the user.
@@ -201,7 +201,7 @@
   -Story point size: 2 hour
 
 
-### [US 03.02.01]
+### [US 03.02.01] **COMPLETED**
   **Rationale:**
 
   -When searching than books should be displayed in such a way that shows the relevant information (description, owner username, status)
@@ -212,7 +212,7 @@
 
   -Low
 
- ** Size:**
+ **Size:**
 
   -Small size, need view to show the books
 
@@ -221,7 +221,7 @@
 
 ## Requesting:
 
-### [US 04.01.01]
+### [US 04.01.01] **COMPLETED**
   **Rationale:**
 
   -Create a request for a book object, check if not accepted or borrowed already
@@ -239,7 +239,7 @@
   -Story point size: 3 hour
 
 
-### [US 04.02.01]
+### [US 04.02.01] **COMPLETED**
   **Rationale:**
 
   -Access information on which books have been requested by a specific user
@@ -257,7 +257,7 @@
   -Story point size: 2 hour
 
 
-### [US 04.03.01]
+### [US 04.03.01] **COMPLETED**
   **Rationale:**
 
   -create a notification each time an owners book is requested
@@ -275,7 +275,7 @@
   -Story point size: 3 hour
 
 
-### [US 04.04.01]
+### [US 04.04.01] **COMPLETED**
   **Rationale:**
 
   -Go through requests and find the ones which contain a specific book for a certain owner
@@ -295,7 +295,7 @@
 
 ## Accepting:
 
-### [US 05.01.01]
+### [US 05.01.01] **COMPLETED**
   **Rationale:**
 
   -Each owner will have a set of incoming requests for their books, and each owner should be able to accept a request to borrow that book. If there are multiple requests for a single book, when one is accepted, other requests for the same book must automatically be declined.
@@ -313,7 +313,7 @@
   -Story point size: 2  hours could be very small function or require more 
 
 
-### [US 05.02.01]
+### [US 05.02.01] **COMPLETED**
   **Rationale:**
 
   -Each owner should be able to decline requests from other users to borrow one of their books, which would remove the request from the owner’s incoming requests
@@ -329,7 +329,7 @@
   -Story point size: 0.5  hours, should be fairly simple to implement
 
 
-### [US 05.03.01]
+### [US 05.03.01] **COMPLETED**
   **Rationale:**
 
   -Borrowers should be notified visually if one of their requests to borrow a book from another owner is accepted.
@@ -347,7 +347,7 @@
   -Story point size: 5 hours, we are unfamiliar with sending things between users and updating profiles as necessary. 
 
 
-### [US 05.04.01]
+### [US 05.04.01] **COMPLETED**
  **Rationale:**
 
   -Each borrower should be able to view a list of their outgoing requests that have been accepted.
@@ -376,13 +376,11 @@
 
   **Risk level:**
 
-  -HIGH
-
-  -Unsure how to implement this and some clarification to what “scanning” entails, and the changes associated with scanning a book.
+  -medium
 
   **Size:**
 
-  -Story point size: ?  hours, dependent on what “scanning” is
+  -Story point size: 3 points
 
 
 ### [US 06.02.01]
@@ -394,13 +392,13 @@
 
   **Risk level:**
 
-  -HIGH
+  -Medium
 
   -Same as the previous, and is dependent on the functionality of scanning.
 
   **Size:**
 
-  -Story point size: ? is dependent on the scanning process in integration with the request process.
+  -Story point size: 2 hours
 
 
 ### [US 06.03.01]
@@ -517,7 +515,7 @@
 
 ##Location:
 
-### [US 09.01.01]
+### [US 09.01.01] **COMPLETED**
   **Rationale:**
 
   -Ask for geo location
@@ -539,7 +537,7 @@
   -Story point size: 5 hours
 
 
-### [US 09.02.01]
+### [US 09.02.01] **COMPLETED**
   **Rationale:**
 
   -View the location of where to receive the book
