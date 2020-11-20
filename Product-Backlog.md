@@ -367,7 +367,7 @@
   
 ## Borrowing:
 
-### [US 06.01.01]
+### [US 06.01.01] **COMPLETED**
   **Rationale:**
 
   -Each owner should be able to hand over a book to another user that requested it, by scanning the book ISBN code and changing the status of the book to borrowed.
@@ -383,7 +383,7 @@
   -Story point size: 3 points
 
 
-### [US 06.02.01]
+### [US 06.02.01] **COMPLETED**
   **Rationale:**
 
   -Each borrower should be able to receive an accepted book, by scanning the book once it is in their possession, to confirm that the book has been borrowed, and complete the transaction.
@@ -401,14 +401,14 @@
   -Story point size: 2 hours
 
 
-### [US 06.03.01]
+### [US 06.03.01] **COMPLETED**
   **Rationale:**
 
   -Each borrower should be able to view a list of books that they are currently borrowing
 
   -As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I know what I currently have.
 
- ** Risk level:**
+ **Risk level:**
 
   -Low
 
@@ -421,7 +421,7 @@
 
 ## Returning:
 
-### [US 07.01.01]
+### [US 07.01.01] **COMPLETED**
   **Rationale:**
 
   -Scanning the book to get ISBN code, change the borrowed book status to available, and remove it from the list of borrowed books
@@ -439,7 +439,7 @@
   -Story point size: 2 hour
 
 
-### [US 07.02.01]
+### [US 07.02.01] **COMPLETED**
   **Rationale:**
 
   -An owner should be able to receive a returned book from a borrower.
@@ -463,7 +463,7 @@
 
 ## Photographs:
 
-### [US 08.01.01]
+### [US 08.01.01] **COMPLETED**
   **Rationale:**
 
   -Owner can add photo, WHO KNOWS WHERE THOUGH
@@ -481,7 +481,7 @@
   -Story point size: 3 hour
 
 
-### [US 08.02.01]
+### [US 08.02.01] **COMPLETED**
   **Rationale:**
 
   -Owner can delete photos, remove it from the book class because there is only one photo to attach
@@ -497,7 +497,7 @@
   -Story point size: 2 hour
 
 
-### [US 08.03.01]
+### [US 08.03.01] **COMPLETED**
   **Rationale:**
 
   -See photo depending on implementation
@@ -528,7 +528,7 @@
 
   -As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book so that the borrower knows where I want to hand the book over at.
 
- ** Risk level:**
+ **Risk level:**
 
   -High
 
