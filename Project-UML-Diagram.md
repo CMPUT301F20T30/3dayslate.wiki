@@ -1,3 +1,10 @@
+Final UML diagram:
+
+![](https://raw.githubusercontent.com/CMPUT301F20T30/3dayslate/master/doc/FinalUML.png)
+
+Differences:
+-completed borrowing and returning
+- removed image from book
 
 Third Version of uml
 
